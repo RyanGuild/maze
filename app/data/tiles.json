@@ -1,0 +1,2412 @@
+{
+  "$schema": "./tiles.schema.json",
+  "version": "1.0.0",
+  "tileSize": {
+    "width": 10,
+    "height": 10,
+    "unit": "feet"
+  },
+  "legend": {
+    "#": "wall",
+    ".": "floor",
+    "~": "water/swamp",
+    "T": "tree",
+    "R": "rock/boulder",
+    "C": "chest/container",
+    "P": "pillar",
+    "S": "statue",
+    "D": "debris",
+    "^": "trap",
+    "L": "ladder/stairs",
+    "*": "campfire/light",
+    "?": "interactable"
+  },
+  "tiles": {
+    "1": {
+      "N": [
+        {
+          "id": "1N-001",
+          "name": "Dead End Chamber",
+          "description": "A cramped chamber with a single northern exit",
+          "tags": [
+            "dead-end",
+            "chamber"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#.......##",
+            "#.......##",
+            "#........#",
+            "#........#",
+            "#.......##",
+            "#.......##",
+            "##.....###",
+            "##########"
+          ],
+          "features": [],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            }
+          ]
+        },
+        {
+          "id": "1N-002",
+          "name": "Swamp Alcove",
+          "description": "A boggy dead end with murky water",
+          "tags": [
+            "dead-end",
+            "swamp",
+            "water"
+          ],
+          "difficulty": 1,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#..~~~..##",
+            "#.~~~~..##",
+            "#..~~~...#",
+            "#...~~...#",
+            "#........#",
+            "#........#",
+            "##......##",
+            "##########"
+          ],
+          "features": [
+            {
+              "type": "hazard",
+              "name": "Murky Water",
+              "position": [
+                4,
+                4
+              ],
+              "radius": 2
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            }
+          ]
+        }
+      ],
+      "S": [
+        {
+          "id": "1S-001",
+          "name": "Southern Alcove",
+          "description": "A small chamber opening to the south",
+          "tags": [
+            "dead-end",
+            "chamber"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "##########",
+            "##......##",
+            "#........#",
+            "#........#",
+            "#........#",
+            "#........#",
+            "#.......##",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "south"
+            }
+          ]
+        }
+      ],
+      "E": [
+        {
+          "id": "1E-001",
+          "name": "Eastern Pocket",
+          "description": "A chamber with an eastern passage",
+          "tags": [
+            "dead-end",
+            "chamber"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "##########",
+            "##......##",
+            "#........#",
+            "#........#",
+            "#.........",
+            "#.........",
+            "#.........",
+            "#........#",
+            "##......##",
+            "##########"
+          ],
+          "features": [],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        }
+      ],
+      "W": [
+        {
+          "id": "1W-001",
+          "name": "Western Nook",
+          "description": "A chamber with a western passage",
+          "tags": [
+            "dead-end",
+            "chamber"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "##########",
+            "##......##",
+            "#........#",
+            "#........#",
+            ".........#",
+            ".........#",
+            ".........#",
+            "#........#",
+            "##......##",
+            "##########"
+          ],
+          "features": [],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        }
+      ]
+    },
+    "2": {
+      "NS": [
+        {
+          "id": "2NS-001",
+          "name": "Straight Corridor",
+          "description": "A simple north-south passage",
+          "tags": [
+            "corridor",
+            "straight"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#.......##",
+            "#........#",
+            "#........#",
+            "#........#",
+            "#........#",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            }
+          ]
+        },
+        {
+          "id": "2NS-002",
+          "name": "Pillared Hall",
+          "description": "A corridor with supporting pillars",
+          "tags": [
+            "corridor",
+            "pillars"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#..P..P..#",
+            "#........#",
+            "#........#",
+            "#........#",
+            "#........#",
+            "#..P..P..#",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "obstacle",
+              "name": "Stone Pillar",
+              "position": [
+                2,
+                2
+              ],
+              "blocking": true
+            },
+            {
+              "type": "obstacle",
+              "name": "Stone Pillar",
+              "position": [
+                6,
+                2
+              ],
+              "blocking": true
+            },
+            {
+              "type": "obstacle",
+              "name": "Stone Pillar",
+              "position": [
+                2,
+                7
+              ],
+              "blocking": true
+            },
+            {
+              "type": "obstacle",
+              "name": "Stone Pillar",
+              "position": [
+                6,
+                7
+              ],
+              "blocking": true
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            }
+          ]
+        },
+        {
+          "id": "2NS-003",
+          "name": "Flooded Passage",
+          "description": "A waterlogged corridor",
+          "tags": [
+            "corridor",
+            "swamp",
+            "water"
+          ],
+          "difficulty": 1,
+          "layout": [
+            "###...####",
+            "##..~..###",
+            "#..~~~..##",
+            "#..~~~...#",
+            "#...~~...#",
+            "#...~~...#",
+            "#..~~~...#",
+            "#..~~~..##",
+            "##..~..###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "terrain",
+              "name": "Shallow Water",
+              "position": [
+                4,
+                4
+              ],
+              "radius": 2,
+              "movementCost": 2
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            }
+          ]
+        }
+      ],
+      "EW": [
+        {
+          "id": "2EW-001",
+          "name": "East-West Corridor",
+          "description": "A simple east-west passage",
+          "tags": [
+            "corridor",
+            "straight"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "##########",
+            "##......##",
+            "#........#",
+            "#........#",
+            "..........",
+            "..........",
+            "..........",
+            "#........#",
+            "##......##",
+            "##########"
+          ],
+          "features": [],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        },
+        {
+          "id": "2EW-002",
+          "name": "Rubble-Strewn Path",
+          "description": "A corridor partially blocked by debris",
+          "tags": [
+            "corridor",
+            "debris",
+            "difficult"
+          ],
+          "difficulty": 1,
+          "layout": [
+            "##########",
+            "##..D...##",
+            "#...D....#",
+            "#....D...#",
+            "...D......",
+            "..........",
+            ".....D....",
+            "#..D.....#",
+            "##......##",
+            "##########"
+          ],
+          "features": [
+            {
+              "type": "terrain",
+              "name": "Rubble",
+              "positions": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  2
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  5,
+                  6
+                ],
+                [
+                  3,
+                  7
+                ]
+              ],
+              "movementCost": 2
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        },
+        {
+          "id": "2EW-003",
+          "name": "Boardwalk Span",
+          "description": "A damp corridor with makeshift planks laid over shallow muck",
+          "tags": [
+            "corridor",
+            "swamp",
+            "water",
+            "boardwalk"
+          ],
+          "difficulty": 1,
+          "layout": [
+            "##########",
+            "##..~~..##",
+            "#..~~~~..#",
+            "#..~..~..#",
+            "...D......",
+            "....~~....",
+            ".....D....",
+            "#........#",
+            "##......##",
+            "##########"
+          ],
+          "features": [
+            {
+              "type": "terrain",
+              "name": "Shallow Muck",
+              "position": [
+                5,
+                5
+              ],
+              "radius": 2,
+              "movementCost": 2
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        },
+        {
+          "id": "2EW-004",
+          "name": "Collapsed Culvert",
+          "description": "A low passage with a caved-in drainage channel and scattered stone",
+          "tags": [
+            "corridor",
+            "collapse",
+            "rocks",
+            "difficult"
+          ],
+          "difficulty": 1,
+          "layout": [
+            "##########",
+            "##..R...##",
+            "#...RR...#",
+            "#....R...#",
+            "....R.....",
+            "..........",
+            ".....R....",
+            "#...RR...#",
+            "##...R..##",
+            "##########"
+          ],
+          "features": [
+            {
+              "type": "obstacle",
+              "name": "Fallen Stone",
+              "positions": [
+                [
+                  4,
+                  2
+                ],
+                [
+                  5,
+                  2
+                ],
+                [
+                  5,
+                  7
+                ]
+              ],
+              "blocking": true
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        },
+        {
+          "id": "2EW-005",
+          "name": "Hanging Moss Hall",
+          "description": "A passage veiled in dangling moss and tangled roots",
+          "tags": [
+            "corridor",
+            "vegetation",
+            "swamp"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "##########",
+            "##..T...##",
+            "#...TT...#",
+            "#..T.....#",
+            "..........",
+            ".....T....",
+            "....TT....",
+            "#...T....#",
+            "##......##",
+            "##########"
+          ],
+          "features": [
+            {
+              "type": "terrain",
+              "name": "Hanging Moss",
+              "positions": [
+                [
+                  4,
+                  2
+                ],
+                [
+                  5,
+                  2
+                ],
+                [
+                  3,
+                  3
+                ]
+              ],
+              "concealment": true
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        }
+      ],
+      "NE": [
+        {
+          "id": "2NE-001",
+          "name": "Right Angle Turn",
+          "description": "A corner turning from north to east",
+          "tags": [
+            "corner",
+            "turn"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#.......##",
+            "#........#",
+            "#.........",
+            "#.........",
+            "#.........",
+            "#........#",
+            "##......##",
+            "##########"
+          ],
+          "features": [],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        },
+        {
+          "id": "2NE-002",
+          "name": "Overgrown Corner",
+          "description": "A corner choked with vegetation",
+          "tags": [
+            "corner",
+            "vegetation",
+            "swamp"
+          ],
+          "difficulty": 1,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#..TT...##",
+            "#..T.....#",
+            "#.........",
+            "#.........",
+            "#....T....",
+            "#...TT...#",
+            "##......##",
+            "##########"
+          ],
+          "features": [
+            {
+              "type": "obstacle",
+              "name": "Dense Vegetation",
+              "positions": [
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              "blocking": false,
+              "concealment": true
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        },
+        {
+          "id": "2NE-003",
+          "name": "Crumbled Shrine Turn",
+          "description": "A bend marked by a toppled roadside shrine and scattered stones",
+          "tags": [
+            "corner",
+            "shrine",
+            "ruins"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#...S...##",
+            "#....D...#",
+            "#.........",
+            "#.........",
+            "#....R....",
+            "#...DD...#",
+            "##......##",
+            "##########"
+          ],
+          "features": [
+            {
+              "type": "interactable",
+              "name": "Toppled Shrine",
+              "position": [
+                4,
+                2
+              ],
+              "actions": [
+                "examine",
+                "pray"
+              ]
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        },
+        {
+          "id": "2NE-004",
+          "name": "Hunter's Cache Corner",
+          "description": "A sharp turn with a stashed container tucked behind a broken pillar",
+          "tags": [
+            "corner",
+            "cache",
+            "interactable"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#..P....##",
+            "#..C.....#",
+            "#.........",
+            "#.........",
+            "#.....P...",
+            "#........#",
+            "##......##",
+            "##########"
+          ],
+          "features": [
+            {
+              "type": "interactable",
+              "name": "Stashed Cache",
+              "position": [
+                3,
+                3
+              ],
+              "actions": [
+                "search",
+                "open"
+              ],
+              "searchable": true
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        },
+        {
+          "id": "2NE-005",
+          "name": "Snare-Baited Bend",
+          "description": "A bend with a crude snare hidden under reeds and rotting cord",
+          "tags": [
+            "corner",
+            "trapped",
+            "dangerous"
+          ],
+          "difficulty": 2,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#..^....##",
+            "#........#",
+            "#.........",
+            "#.........",
+            "#....D....",
+            "#........#",
+            "##......##",
+            "##########"
+          ],
+          "features": [
+            {
+              "type": "hazard",
+              "name": "Snare Trap",
+              "position": [
+                3,
+                2
+              ],
+              "hidden": true,
+              "dc": 14,
+              "effect": "immobilized"
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        },
+        {
+          "id": "2NE-006",
+          "name": "Root-Choked Corner",
+          "description": "A tight turn where roots push through cracked masonry",
+          "tags": [
+            "corner",
+            "vegetation",
+            "swamp"
+          ],
+          "difficulty": 1,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#..TT...##",
+            "#...T....#",
+            "#.........",
+            "#.........",
+            "#....TT...",
+            "#....T...#",
+            "##......##",
+            "##########"
+          ],
+          "features": [
+            {
+              "type": "obstacle",
+              "name": "Thick Roots",
+              "positions": [
+                [
+                  2,
+                  2
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  4,
+                  3
+                ]
+              ],
+              "blocking": false,
+              "concealment": true
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        }
+      ],
+      "NW": [
+        {
+          "id": "2NW-001",
+          "name": "Northwest Corner",
+          "description": "A corner turning from north to west",
+          "tags": [
+            "corner",
+            "turn"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#.......##",
+            "#........#",
+            ".........#",
+            ".........#",
+            ".........#",
+            "#........#",
+            "##......##",
+            "##########"
+          ],
+          "features": [],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        }
+      ],
+      "SE": [
+        {
+          "id": "2SE-001",
+          "name": "Southeast Corner",
+          "description": "A corner turning from south to east",
+          "tags": [
+            "corner",
+            "turn"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "##########",
+            "##......##",
+            "#........#",
+            "#........#",
+            "#.........",
+            "#.........",
+            "#.......#.",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        }
+      ],
+      "SW": [
+        {
+          "id": "2SW-001",
+          "name": "Southwest Corner",
+          "description": "A corner turning from south to west",
+          "tags": [
+            "corner",
+            "turn"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "##########",
+            "##......##",
+            "#........#",
+            "#........#",
+            ".........#",
+            ".........#",
+            "........##",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        }
+      ]
+    },
+    "3": {
+      "NSE": [
+        {
+          "id": "3NSE-001",
+          "name": "T-Junction East",
+          "description": "A three-way intersection opening north, south, and east",
+          "tags": [
+            "junction",
+            "t-junction"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#.......##",
+            "#........#",
+            "#.........",
+            "#.........",
+            "#.......#.",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        },
+        {
+          "id": "3NSE-002",
+          "name": "Shrine Junction",
+          "description": "A junction with a small shrine",
+          "tags": [
+            "junction",
+            "shrine",
+            "interactable"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#...S...##",
+            "#........#",
+            "#.........",
+            "#.........",
+            "#.......#.",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "interactable",
+              "name": "Weathered Shrine",
+              "position": [
+                4,
+                2
+              ],
+              "actions": [
+                "examine",
+                "pray"
+              ]
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        },
+        {
+          "id": "3NSE-003",
+          "name": "Waystone Junction",
+          "description": "A three-way split marked by a mossy waystone set into the floor",
+          "tags": [
+            "junction",
+            "waystone",
+            "interactable",
+            "low-fantasy"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#...S...##",
+            "#....R...#",
+            "#.........",
+            "#.........",
+            "#.......#.",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "interactable",
+              "name": "Mossy Waystone",
+              "position": [
+                4,
+                2
+              ],
+              "actions": [
+                "examine",
+                "rub-clean"
+              ]
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        },
+        {
+          "id": "3NSE-004",
+          "name": "Bog Lantern Split",
+          "description": "A junction where a guttering lantern hangs over slick stones",
+          "tags": [
+            "junction",
+            "swamp",
+            "water",
+            "light"
+          ],
+          "difficulty": 1,
+          "layout": [
+            "###...####",
+            "##..~..###",
+            "#..~~~..##",
+            "#....*...#",
+            "#..~~~....",
+            "#...~~....",
+            "#.......#.",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "terrain",
+              "name": "Slick Stones",
+              "position": [
+                4,
+                3
+              ],
+              "radius": 2,
+              "movementCost": 2
+            },
+            {
+              "type": "interactable",
+              "name": "Guttering Lantern",
+              "position": [
+                5,
+                3
+              ],
+              "actions": [
+                "light",
+                "extinguish",
+                "examine"
+              ]
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        },
+        {
+          "id": "3NSE-005",
+          "name": "Smuggler's Chalkmark",
+          "description": "A three-way split with faint chalk marks on the wall stones",
+          "tags": [
+            "junction",
+            "smuggler",
+            "interactable"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#....?..##",
+            "#........#",
+            "#.........",
+            "#.........",
+            "#.......#.",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "interactable",
+              "name": "Chalk Marks",
+              "position": [
+                5,
+                2
+              ],
+              "actions": [
+                "examine",
+                "decipher"
+              ]
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        },
+        {
+          "id": "3NSE-006",
+          "name": "Fallen Gateposts",
+          "description": "A junction flanked by broken gateposts and half-buried masonry",
+          "tags": [
+            "junction",
+            "ruins",
+            "pillars"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#..P..P.##",
+            "#........#",
+            "#.........",
+            "#.........",
+            "#..P..P.#.",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "obstacle",
+              "name": "Broken Gatepost",
+              "positions": [
+                [
+                  2,
+                  2
+                ],
+                [
+                  5,
+                  2
+                ]
+              ],
+              "blocking": true
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        },
+        {
+          "id": "3NSE-007",
+          "name": "Watchman's Rest",
+          "description": "A junction with an old lookout's nook and cold ashes",
+          "tags": [
+            "junction",
+            "camp",
+            "watch",
+            "interactable"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#.......##",
+            "#....*...#",
+            "#....DD...",
+            "#.........",
+            "#.......#.",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "interactable",
+              "name": "Cold Ashes",
+              "position": [
+                5,
+                3
+              ],
+              "actions": [
+                "examine",
+                "search"
+              ],
+              "searchable": true
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        },
+        {
+          "id": "3NSE-008",
+          "name": "Leech Pool Split",
+          "description": "A fork where dark water gathers in a shallow pool",
+          "tags": [
+            "junction",
+            "swamp",
+            "water",
+            "hazard"
+          ],
+          "difficulty": 2,
+          "layout": [
+            "###...####",
+            "##..~..###",
+            "#..~~~..##",
+            "#..~~~...#",
+            "#..~~~~~..",
+            "#...~~~...",
+            "#.......#.",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "hazard",
+              "name": "Leech-Infested Water",
+              "position": [
+                4,
+                4
+              ],
+              "radius": 2,
+              "hazard": true
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        },
+        {
+          "id": "3NSE-009",
+          "name": "Tanglewire Junction",
+          "description": "A junction with a hidden tripwire stretched low across the stones",
+          "tags": [
+            "junction",
+            "trapped",
+            "dangerous"
+          ],
+          "difficulty": 2,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#.......##",
+            "#..^.....#",
+            "#.........",
+            "#.........",
+            "#.......#.",
+            "#....D..##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "hazard",
+              "name": "Tripwire",
+              "position": [
+                3,
+                3
+              ],
+              "hidden": true,
+              "dc": 15,
+              "effect": "prone"
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        },
+        {
+          "id": "3NSE-010",
+          "name": "Rune-Scored Threshold",
+          "description": "A split with old runes scratched into the lintel stones",
+          "tags": [
+            "junction",
+            "runes",
+            "interactable"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#...??..##",
+            "#........#",
+            "#.........",
+            "#.........",
+            "#.......#.",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "interactable",
+              "name": "Old Runes",
+              "position": [
+                4,
+                2
+              ],
+              "actions": [
+                "examine",
+                "decipher"
+              ]
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            }
+          ]
+        }
+      ],
+      "NSW": [
+        {
+          "id": "3NSW-001",
+          "name": "T-Junction West",
+          "description": "A three-way intersection opening north, south, and west",
+          "tags": [
+            "junction",
+            "t-junction"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#.......##",
+            "#........#",
+            ".........#",
+            ".........#",
+            "........##",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        }
+      ],
+      "NEW": [
+        {
+          "id": "3NEW-001",
+          "name": "T-Junction North",
+          "description": "A three-way intersection opening north, east, and west",
+          "tags": [
+            "junction",
+            "t-junction"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#.......##",
+            "#........#",
+            "..........",
+            "..........",
+            "..........",
+            "#........#",
+            "##......##",
+            "##########"
+          ],
+          "features": [],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        },
+        {
+          "id": "3NEW-002",
+          "name": "Campsite Junction",
+          "description": "A junction with remnants of a camp",
+          "tags": [
+            "junction",
+            "camp",
+            "interactable"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#.......##",
+            "#........#",
+            "..........",
+            ".....*....",
+            "....DD....",
+            "#........#",
+            "##......##",
+            "##########"
+          ],
+          "features": [
+            {
+              "type": "interactable",
+              "name": "Cold Campfire",
+              "position": [
+                5,
+                5
+              ],
+              "actions": [
+                "examine",
+                "rest"
+              ]
+            },
+            {
+              "type": "terrain",
+              "name": "Scattered Supplies",
+              "positions": [
+                [
+                  4,
+                  6
+                ],
+                [
+                  5,
+                  6
+                ]
+              ],
+              "searchable": true
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        }
+      ],
+      "SEW": [
+        {
+          "id": "3SEW-001",
+          "name": "T-Junction South",
+          "description": "A three-way intersection opening south, east, and west",
+          "tags": [
+            "junction",
+            "t-junction"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "##########",
+            "##......##",
+            "#........#",
+            "#........#",
+            "..........",
+            "..........",
+            "........#.",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        }
+      ]
+    },
+    "4": {
+      "NSEW": [
+        {
+          "id": "4NSEW-001",
+          "name": "Crossroads",
+          "description": "A four-way intersection",
+          "tags": [
+            "crossroads",
+            "intersection"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#.......##",
+            "#........#",
+            "..........",
+            "..........",
+            "........#.",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        },
+        {
+          "id": "4NSEW-002",
+          "name": "Central Plaza",
+          "description": "A wide crossroads with a central feature",
+          "tags": [
+            "crossroads",
+            "plaza",
+            "open"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#........#",
+            "#........#",
+            "....SS....",
+            "....SS....",
+            "..........",
+            "#........#",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "obstacle",
+              "name": "Central Monument",
+              "position": [
+                4,
+                4
+              ],
+              "size": [
+                2,
+                2
+              ],
+              "blocking": true
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        },
+        {
+          "id": "4NSEW-003",
+          "name": "Flooded Crossroads",
+          "description": "A waterlogged four-way intersection",
+          "tags": [
+            "crossroads",
+            "swamp",
+            "water"
+          ],
+          "difficulty": 2,
+          "layout": [
+            "###...####",
+            "##..~..###",
+            "#..~~~..##",
+            "#..~~~...#",
+            "..~~~~~...",
+            "...~~~....",
+            "...~~~..#.",
+            "#..~~~..##",
+            "##..~..###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "terrain",
+              "name": "Deep Swamp Water",
+              "position": [
+                4,
+                4
+              ],
+              "radius": 3,
+              "movementCost": 3,
+              "hazard": true
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        },
+        {
+          "id": "4NSEW-004",
+          "name": "Trapped Crossroads",
+          "description": "A dangerous intersection with hidden traps",
+          "tags": [
+            "crossroads",
+            "trapped",
+            "dangerous"
+          ],
+          "difficulty": 3,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#..^....##",
+            "#........#",
+            "......^...",
+            "..........",
+            ".....^..#.",
+            "#........#",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "hazard",
+              "name": "Pit Trap",
+              "position": [
+                2,
+                2
+              ],
+              "hidden": true,
+              "dc": 15,
+              "damage": "2d6"
+            },
+            {
+              "type": "hazard",
+              "name": "Snare Trap",
+              "position": [
+                6,
+                4
+              ],
+              "hidden": true,
+              "dc": 12,
+              "effect": "immobilized"
+            },
+            {
+              "type": "hazard",
+              "name": "Spike Trap",
+              "position": [
+                4,
+                6
+              ],
+              "hidden": true,
+              "dc": 14,
+              "damage": "1d8+2"
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        },
+        {
+          "id": "4NSEW-005",
+          "name": "Old Well Crossing",
+          "description": "A wide crossroads centered on a stone-lined well",
+          "tags": [
+            "crossroads",
+            "well",
+            "interactable",
+            "low-fantasy"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#.......##",
+            "#....L...#",
+            "..........",
+            ".....L....",
+            "........#.",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "interactable",
+              "name": "Stone Well",
+              "position": [
+                5,
+                4
+              ],
+              "actions": [
+                "peer",
+                "lower-rope",
+                "draw-water"
+              ]
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        },
+        {
+          "id": "4NSEW-006",
+          "name": "Broken Cartway",
+          "description": "A crossing littered with splintered boards and a snapped wheel",
+          "tags": [
+            "crossroads",
+            "debris",
+            "difficult"
+          ],
+          "difficulty": 1,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#....D..##",
+            "#...DD...#",
+            "...D......",
+            "......D...",
+            "....DD..#.",
+            "#..D....##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "terrain",
+              "name": "Splintered Debris",
+              "positions": [
+                [
+                  4,
+                  2
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  6,
+                  5
+                ]
+              ],
+              "movementCost": 2
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        },
+        {
+          "id": "4NSEW-007",
+          "name": "Mossy Menhirs",
+          "description": "A crossroads with two leaning standing stones overgrown with moss",
+          "tags": [
+            "crossroads",
+            "ruins",
+            "stone",
+            "moss"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#.......##",
+            "#..S.....#",
+            ".....S....",
+            "..........",
+            "........#.",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "obstacle",
+              "name": "Standing Stone",
+              "position": [
+                3,
+                3
+              ],
+              "blocking": true
+            },
+            {
+              "type": "obstacle",
+              "name": "Standing Stone",
+              "position": [
+                5,
+                4
+              ],
+              "blocking": true
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        },
+        {
+          "id": "4NSEW-008",
+          "name": "Tarpit Crossing",
+          "description": "A four-way crossing with black, sticky pools that swallow boots",
+          "tags": [
+            "crossroads",
+            "swamp",
+            "hazard",
+            "water"
+          ],
+          "difficulty": 2,
+          "layout": [
+            "###...####",
+            "##..~..###",
+            "#..~~~..##",
+            "#..~~~...#",
+            "..~~~~~...",
+            "...~~~....",
+            "...~~~..#.",
+            "#..~~~..##",
+            "##..~..###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "hazard",
+              "name": "Sticky Tarpit",
+              "position": [
+                4,
+                4
+              ],
+              "radius": 2,
+              "hazard": true
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        },
+        {
+          "id": "4NSEW-009",
+          "name": "Fallen Tree Arch",
+          "description": "A crossing where a fallen tree has been propped into a crude arch",
+          "tags": [
+            "crossroads",
+            "vegetation",
+            "swamp"
+          ],
+          "difficulty": 1,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#..TT...##",
+            "#...T....#",
+            "..........",
+            "....T.....",
+            "....TT..#.",
+            "#........#",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "obstacle",
+              "name": "Fallen Tree",
+              "positions": [
+                [
+                  3,
+                  2
+                ],
+                [
+                  4,
+                  2
+                ],
+                [
+                  4,
+                  3
+                ]
+              ],
+              "blocking": false,
+              "concealment": true
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        },
+        {
+          "id": "4NSEW-010",
+          "name": "Milestone Cross",
+          "description": "A crossroads with a chipped milestone and an old post",
+          "tags": [
+            "crossroads",
+            "waystone",
+            "interactable"
+          ],
+          "difficulty": 0,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#.......##",
+            "#....P...#",
+            ".....S....",
+            "..........",
+            "........#.",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "interactable",
+              "name": "Chipped Milestone",
+              "position": [
+                5,
+                4
+              ],
+              "actions": [
+                "examine"
+              ]
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        },
+        {
+          "id": "4NSEW-011",
+          "name": "Ritual Ring",
+          "description": "A crossing with a rough circle of stones blackened by old fires",
+          "tags": [
+            "crossroads",
+            "ritual",
+            "camp"
+          ],
+          "difficulty": 1,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#...S...##",
+            "#........#",
+            "....*.....",
+            ".....S....",
+            "........#.",
+            "#.......##",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "interactable",
+              "name": "Blackened Fire Ring",
+              "position": [
+                4,
+                4
+              ],
+              "actions": [
+                "examine",
+                "rest"
+              ]
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        },
+        {
+          "id": "4NSEW-012",
+          "name": "Snarefield Cross",
+          "description": "A four-way junction where hunters set multiple traps",
+          "tags": [
+            "crossroads",
+            "trapped",
+            "dangerous"
+          ],
+          "difficulty": 3,
+          "layout": [
+            "###...####",
+            "##.....###",
+            "#..^....##",
+            "#........#",
+            ".....^....",
+            "....^.....",
+            "........#.",
+            "#........#",
+            "##.....###",
+            "###...####"
+          ],
+          "features": [
+            {
+              "type": "hazard",
+              "name": "Snare Trap",
+              "position": [
+                2,
+                2
+              ],
+              "hidden": true,
+              "dc": 15,
+              "effect": "immobilized"
+            },
+            {
+              "type": "hazard",
+              "name": "Tripwire",
+              "position": [
+                5,
+                4
+              ],
+              "hidden": true,
+              "dc": 14,
+              "effect": "prone"
+            },
+            {
+              "type": "hazard",
+              "name": "Spike Trap",
+              "position": [
+                4,
+                5
+              ],
+              "hidden": true,
+              "dc": 16,
+              "damage": "1d8+2"
+            }
+          ],
+          "connections": [
+            {
+              "type": "door",
+              "direction": "north"
+            },
+            {
+              "type": "door",
+              "direction": "south"
+            },
+            {
+              "type": "door",
+              "direction": "east"
+            },
+            {
+              "type": "door",
+              "direction": "west"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
